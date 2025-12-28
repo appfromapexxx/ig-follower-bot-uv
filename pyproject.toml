@@ -1,0 +1,11 @@
+[project]
+name = "auto-ig-follow-people"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1.2.1",
+    "selenium>=4.39.0",
+    "webdriver-manager>=4.0.2",
+]
